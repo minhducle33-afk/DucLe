@@ -85,7 +85,7 @@ def el(parent, tag, text=None, **kw):
         e.text = str(text)
     return e
 root = ET.Element(f'{{{NS}}}gbXML', temperatureUnit='C', lengthUnit='Meters', areaUnit='SquareMeters',
-                  volumeUnit='CubicMeters', useSIUnitsForResults='true', version='6.01')
+                  volumeUnit='CubicMeters', useSIUnitsForResults='true', version='7.03')
 campus = el(root, 'Campus', id='campus')
 loc = el(campus, 'Location')
 el(loc, 'Name', 'Ho Chi Minh City'); el(loc, 'Latitude', 10.82); el(loc, 'Longitude', 106.63)

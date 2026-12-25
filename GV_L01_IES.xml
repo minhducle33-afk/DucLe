@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<gbXML xmlns="http://www.gbxml.org/schema" temperatureUnit="C" lengthUnit="Meters" areaUnit="SquareMeters" volumeUnit="CubicMeters" useSIUnitsForResults="true" version="6.01">
+<gbXML xmlns="http://www.gbxml.org/schema" temperatureUnit="C" lengthUnit="Meters" areaUnit="SquareMeters" volumeUnit="CubicMeters" useSIUnitsForResults="true" version="7.03">
   <Campus id="campus">
     <Location>
       <Name>Ho Chi Minh City</Name>
