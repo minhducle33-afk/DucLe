@@ -2,13 +2,18 @@
 <gbXML xmlns="http://www.gbxml.org/schema" temperatureUnit="C" lengthUnit="Meters" areaUnit="SquareMeters" volumeUnit="CubicMeters" useSIUnitsForResults="true" version="7.03">
   <Campus id="campus">
     <Location>
+      <ZipcodeOrPostalCode>700000</ZipcodeOrPostalCode>
       <Name>Ho Chi Minh City</Name>
       <Latitude>10.82</Latitude>
       <Longitude>106.63</Longitude>
       <CADModelAzimuth>0</CADModelAzimuth>
     </Location>
-    <Building id="bld" buildingType="University">
+    <Building id="bld" buildingType="SchoolOrUniversity">
       <Area>5554.46</Area>
+      <BuildingStorey id="L01">
+        <Name>L01</Name>
+        <Level>0</Level>
+      </BuildingStorey>
       <Space id="sp0" buildingStoreyIdRef="L01">
         <Name>L01-TBD-Room-02</Name>
         <Area>3.42</Area>
@@ -44240,8 +44245,4 @@
       </PlanarGeometry>
     </Surface>
   </Campus>
-  <BuildingStorey id="L01">
-    <Name>L01</Name>
-    <Level>0</Level>
-  </BuildingStorey>
 </gbXML>

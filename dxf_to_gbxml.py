@@ -88,11 +88,11 @@ root = ET.Element(f'{{{NS}}}gbXML', temperatureUnit='C', lengthUnit='Meters', ar
                   volumeUnit='CubicMeters', useSIUnitsForResults='true', version='7.03')
 campus = el(root, 'Campus', id='campus')
 loc = el(campus, 'Location')
-el(loc, 'Name', 'Ho Chi Minh City'); el(loc, 'Latitude', 10.82); el(loc, 'Longitude', 106.63)
+el(loc, 'ZipcodeOrPostalCode', '700000'); el(loc, 'Name', 'Ho Chi Minh City'); el(loc, 'Latitude', 10.82); el(loc, 'Longitude', 106.63)
 el(loc, 'CADModelAzimuth', 0)
-bld = el(campus, 'Building', id='bld', buildingType='University')
+bld = el(campus, 'Building', id='bld', buildingType='SchoolOrUniversity')
 el(bld, 'Area', round(sum(r.area for r in rooms), 2))
-storey = el(root, 'BuildingStorey', id='L01')
+storey = el(bld, 'BuildingStorey', id='L01')
 el(storey, 'Name', 'L01'); el(storey, 'Level', 0)
 
 def loop(parent, pts):
